@@ -1,0 +1,20 @@
+{
+  "name": "dronecan",
+  "package": "dronecan",
+  "version": "1.0.0",
+  "title": "مكتبة dronecan — مكتبة dronecan للغة APL للغة APL",
+  "description": "مكتبة dronecan للغة APL. كلمات عربية للغة APL تلف حزمة dronecan.",
+  "entry": "dronecan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dronecan"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dronecan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dronecan"
+}
