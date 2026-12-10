@@ -3,7 +3,7 @@
  "package": "dronecan",
  "version": "1.0.0",
  "title": "مكتبة dronecan للغة APL",
- "description": "مكتبة dronecan للغة APL. كلمات عربية للغة APL تلف حزمة dronecan.",
+ "description": "بروتوكول DroneCAN للطائرات بأسماء عربية: خادم المعرّفات وجدول تخصيصها.",
  "entry": "dronecan_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
